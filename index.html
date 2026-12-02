@@ -935,7 +935,9 @@
     /* bottom-anchored cards must clear both the horizontal rail strip and the
        floating chat button that sits just above it — engine default
        (clamp(3rem,12vh,9rem)) lands right in the button's vertical span. */
-    .sc-copy--trail, .sc-copy--lead { bottom: calc(4.75rem + clamp(4.5rem, 12vh, 6rem)); }
+    /* rail strip + chat button + WhatsApp button stacked above it + a gap,
+       so neither floating button covers a card's last line or link */
+    .sc-copy--trail, .sc-copy--lead { bottom: calc(4.75rem + clamp(0.75rem, 3vw, 1.25rem) + 4.15rem + 3.4rem + 0.75rem); }
 
     /* every in-world card to one consistent width on mobile — the
        cards otherwise fall back to their much wider desktop values (or,
@@ -964,10 +966,17 @@
     .hero-stats dt { white-space: normal; font-size: 0.56rem; letter-spacing: 0.03em; line-height: 1.3; }
 
     /* Unternehmen: four icons with one word each. Leistungen: icon + name. */
-    .sc-copy--company h2, .sc-copy--services h2 { font-size: var(--sc-t-xl); }
+    .sc-copy--company h2, .sc-copy--services h2, .sc-copy--models h2 { font-size: var(--sc-t-xl); }
     .feature-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--sc-3) var(--sc-3); margin-top: var(--sc-4); }
-    .feature-grid li { align-items: center; min-width: 0; column-gap: var(--sc-2); }
-    .feature-grid strong { font-size: 0.875rem; }
+    /* long single words (Projektassistenz) break at their soft hyphen
+       instead of running out of the card */
+    .feature-grid li { align-items: center; min-width: 0; column-gap: var(--sc-2); grid-template-columns: auto minmax(0, 1fr); }
+    .feature-grid strong { font-size: 0.875rem; min-width: 0; hyphens: manual; }
+    @media (max-width: 380px) {
+      .feature-grid { column-gap: var(--sc-2); }
+      .feature-grid strong { font-size: 0.8rem; }
+      .feature-grid .icon-box { width: 2rem; height: 2rem; }
+    }
     .feature-grid .icon-box { width: 2.25rem; height: 2.25rem; }
     .feature-grid .icon-box svg { width: 1.15rem; height: 1.15rem; }
     .feature-grid .icon-box { grid-row: auto; }
@@ -975,6 +984,22 @@
     .text-link { margin-top: var(--sc-4); }
     .service-row { padding: 0.55rem 0; }
     .service-row__text span { display: none; }
+    /* short phones (iPhone SE, small Androids): the cards sit above the two
+       floating buttons, so the tall services card and the urgent card tighten */
+    @media (max-height: 800px) {
+      .sc-copy--services h2 { font-size: var(--sc-t-lg); }
+      .sc-copy--services .service-list { margin-top: var(--sc-3); }
+      .service-row { padding: 0.4rem 0; }
+      .service-row .icon-box { width: 2.25rem; height: 2.25rem; }
+      .service-claims { margin-top: var(--sc-3); gap: 0.35rem 0.4rem; }
+      .service-claims li { padding-block: 0.25em; font-size: 0.7rem; }
+      .sc-copy--urgent .sc-body { display: none; }
+    }
+    @media (max-height: 700px) {
+      .sc-copy--services .sc-label { display: none; }
+      .service-row { padding: 0.3rem 0; }
+      .sc-copy--services .service-list, .service-claims { margin-top: var(--sc-2); }
+    }
   }
 </style>
 </head>
@@ -1299,9 +1324,9 @@
       <h2 class="sc-display sc-display--md">Erfahren. Qualifiziert. <span class="text-accent">Leistungsfähig.</span></h2>
       <ul class="feature-grid">
         <li><span class="icon-box"><svg aria-hidden="true"><use href="#ic-flexibel"></use></svg></span><strong>Flexibel</strong><span>Reagiert schnell auf Änderungen auf Ihrer Baustelle.</span></li>
-        <li><span class="icon-box"><svg aria-hidden="true"><use href="#ic-zuverlaessig"></use></svg></span><strong>Zuverlässig</strong><span>Wiederkehrende Monteure, kaum Einarbeitung.</span></li>
-        <li><span class="icon-box"><svg aria-hidden="true"><use href="#ic-kompetent"></use></svg></span><strong>Kompetent</strong><span>Erfahrene Bau- &amp; Projektleiter und eingespielte Monteure.</span></li>
-        <li><span class="icon-box"><svg aria-hidden="true"><use href="#ic-gewissenhaft"></use></svg></span><strong>Gewissenhaft</strong><span>Saubere, nachhaltige Ausführung.</span></li>
+        <li><span class="icon-box"><svg aria-hidden="true"><use href="#ic-zuverlaessig"></use></svg></span><strong>Zuver&shy;lässig</strong><span>Wiederkehrende Monteure, kaum Einarbeitung.</span></li>
+        <li><span class="icon-box"><svg aria-hidden="true"><use href="#ic-kompetent"></use></svg></span><strong>Kompe&shy;tent</strong><span>Erfahrene Bau- &amp; Projektleiter und eingespielte Monteure.</span></li>
+        <li><span class="icon-box"><svg aria-hidden="true"><use href="#ic-gewissenhaft"></use></svg></span><strong>Gewissen&shy;haft</strong><span>Saubere, nachhaltige Ausführung.</span></li>
       </ul>
       <a class="text-link" href="/unternehmen">Mehr über uns <svg aria-hidden="true"><use href="#ic-arrow"></use></svg></a>
     </div>
@@ -1326,10 +1351,10 @@
       <span class="sc-label">Einsatzmodelle</span>
       <h2 class="sc-display sc-display--md">Verstärkung für den gesamten <span class="text-accent">Bauablauf</span></h2>
       <ul class="feature-grid">
-        <li><span class="icon-box"><svg aria-hidden="true"><use href="#ic-struktur"></use></svg></span><strong>Bau- &amp; Projektleiter</strong><span>VOB, HOAI LPH 8, HKLS und Elektro.</span></li>
-        <li><span class="icon-box"><svg aria-hidden="true"><use href="#ic-edit"></use></svg></span><strong>Projektassistenz</strong><span>Anzeigen, Termine und Dokumentation.</span></li>
-        <li><span class="icon-box"><svg aria-hidden="true"><use href="#ic-rwa"></use></svg></span><strong>Rauch- &amp; Brandschutz</strong><span>RWA, RDA, Entrauchung, Brandschutzklappen.</span></li>
-        <li><span class="icon-box"><svg aria-hidden="true"><use href="#ic-team"></use></svg></span><strong>Montageteams</strong><span>Eingespielte Monteure in allen Gewerken.</span></li>
+        <li><span class="icon-box"><svg aria-hidden="true"><use href="#ic-struktur"></use></svg></span><strong>Bau- &amp; Projekt&shy;leiter</strong><span>VOB, HOAI LPH 8, HKLS und Elektro.</span></li>
+        <li><span class="icon-box"><svg aria-hidden="true"><use href="#ic-edit"></use></svg></span><strong>Projekt&shy;assistenz</strong><span>Anzeigen, Termine und Dokumentation.</span></li>
+        <li><span class="icon-box"><svg aria-hidden="true"><use href="#ic-rwa"></use></svg></span><strong>Rauch- &amp; Brand&shy;schutz</strong><span>RWA, RDA, Entrauchung, Brandschutzklappen.</span></li>
+        <li><span class="icon-box"><svg aria-hidden="true"><use href="#ic-team"></use></svg></span><strong>Montage&shy;teams</strong><span>Eingespielte Monteure in allen Gewerken.</span></li>
       </ul>
       <a class="text-link" href="/einsatzmodelle">Zu den Einsatzmodellen <svg aria-hidden="true"><use href="#ic-arrow"></use></svg></a>
     </div>
