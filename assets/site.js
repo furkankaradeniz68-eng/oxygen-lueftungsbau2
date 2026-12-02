@@ -703,8 +703,11 @@
   window.addEventListener('resize', measure);
   window.addEventListener('load', measure);
 
+  // A rail click lands 40% into its leg, not at the leg's first frame: every
+  // leg's copy card fades in after the leg starts, so landing on the boundary
+  // showed an empty frame. The first stop stays at the very top (the hero).
   function jumpTo(nodeIndex) {
-    var frac = bounds[nodeIndex];
+    var frac = nodeIndex === 0 ? 0 : bounds[nodeIndex] + 0.4 * (bounds[nodeIndex + 1] - bounds[nodeIndex]);
     var vh = window.innerHeight || document.documentElement.clientHeight;
     var y = top + frac * total * vh;
     window.scrollTo({ top: y, left: 0, behavior: reduced() ? 'auto' : 'smooth' });
