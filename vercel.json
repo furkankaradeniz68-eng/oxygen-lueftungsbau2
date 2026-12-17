@@ -1,10 +1,19 @@
 {
   "cleanUrls": true,
   "trailingSlash": false,
+  "functions": {
+    "api/blog.js": { "includeFiles": "api/_blog/**" },
+    "api/sitemap.js": { "includeFiles": "api/_blog/**" }
+  },
   "redirects": [
     { "source": "/service", "destination": "/leistungen", "permanent": true },
     { "source": "/service.html", "destination": "/leistungen", "permanent": true },
     { "source": "/ueber-uns", "destination": "/unternehmen", "permanent": true },
     { "source": "/ueber-uns.html", "destination": "/unternehmen", "permanent": true }
+  ],
+  "rewrites": [
+    { "source": "/blog", "destination": "/api/blog" },
+    { "source": "/blog/:slug", "destination": "/api/blog?slug=:slug" },
+    { "source": "/sitemap.xml", "destination": "/api/sitemap" }
   ]
 }

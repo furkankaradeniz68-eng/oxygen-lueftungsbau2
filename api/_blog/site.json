@@ -1,0 +1,118 @@
+{
+ "SITE": "https://www.oxygen-lueftungsbau.de",
+ "ORG": {
+  "@type": "HVACBusiness",
+  "@id": "https://www.oxygen-lueftungsbau.de/#organization",
+  "name": "OXYGEN Lüftungsbau GmbH & Co. KG",
+  "alternateName": "Oxygen Lüftungsbau",
+  "url": "https://www.oxygen-lueftungsbau.de/",
+  "logo": "https://www.oxygen-lueftungsbau.de/assets/brand/logo.png",
+  "image": "https://www.oxygen-lueftungsbau.de/assets/og/startseite.jpg",
+  "description": "Lüftungsbau-Firma aus Edenkoben: Lüftungs- und Klimatechnik, RLT-Anlagen, HLK-Anlagenbau, Rohrleitungsbau und TGA-Planung für Industrie und Gewerbe – deutschlandweit.",
+  "telephone": "+49 6323 9129790",
+  "email": "info@oxygen-lueftungsbau.de",
+  "address": {
+   "@type": "PostalAddress",
+   "streetAddress": "In den Seewiesen 6",
+   "postalCode": "67480",
+   "addressLocality": "Edenkoben",
+   "addressRegion": "Rheinland-Pfalz",
+   "addressCountry": "DE"
+  },
+  "areaServed": {
+   "@type": "Country",
+   "name": "Deutschland"
+  },
+  "openingHoursSpecification": [
+   {
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": [
+     "Monday",
+     "Tuesday",
+     "Wednesday",
+     "Thursday",
+     "Friday"
+    ],
+    "opens": "08:00",
+    "closes": "16:30"
+   }
+  ],
+  "knowsAbout": [
+   "Lüftungstechnik",
+   "Klimatechnik",
+   "RLT-Anlagen",
+   "Rauch- und Wärmeabzugsanlagen (RWA)",
+   "Rauchdruckanlagen (RDA)",
+   "Entrauchungsanlagen",
+   "Reinigung nach VDI 6022",
+   "Anlagenbau Heizung, Lüftung, Kälte, Klima",
+   "Rohrleitungsbau",
+   "TGA-Planung",
+   "CAD-Zeichnung mit AutoCAD und Revit"
+  ]
+ },
+ "WEBSITE": {
+  "@type": "WebSite",
+  "@id": "https://www.oxygen-lueftungsbau.de/#website",
+  "url": "https://www.oxygen-lueftungsbau.de/",
+  "name": "OXYGEN Lüftungsbau",
+  "inLanguage": "de-DE",
+  "publisher": {
+   "@id": "https://www.oxygen-lueftungsbau.de/#organization"
+  }
+ },
+ "PAGES": [
+  {
+   "path": "/",
+   "lastmod": "2026-12-02"
+  },
+  {
+   "path": "/leistungen",
+   "lastmod": "2026-12-02"
+  },
+  {
+   "path": "/lueftung-klimatechnik",
+   "lastmod": "2026-12-02"
+  },
+  {
+   "path": "/anlagenbau",
+   "lastmod": "2026-12-02"
+  },
+  {
+   "path": "/rohrleitungsbau",
+   "lastmod": "2026-12-02"
+  },
+  {
+   "path": "/cad-tga-planung",
+   "lastmod": "2026-12-02"
+  },
+  {
+   "path": "/einsatzmodelle",
+   "lastmod": "2026-12-02"
+  },
+  {
+   "path": "/unternehmen",
+   "lastmod": "2026-12-02"
+  },
+  {
+   "path": "/referenzen",
+   "lastmod": "2026-12-02"
+  },
+  {
+   "path": "/karriere",
+   "lastmod": "2026-12-02"
+  },
+  {
+   "path": "/kontakt",
+   "lastmod": "2026-12-02"
+  },
+  {
+   "path": "/impressum",
+   "lastmod": "2026-12-02"
+  },
+  {
+   "path": "/datenschutz",
+   "lastmod": "2026-12-02"
+  }
+ ]
+}

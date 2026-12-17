@@ -1,0 +1,71 @@
+{
+  "briefing": {
+    "url": "steht im Auftrag der Routine, nicht hier (Repository ist öffentlich)",
+    "stand": "2026-12-17T09:51:41Z",
+    "freigabe": "am 17.12.2026 im Chat erteilt, der Status im Dokument selbst gilt nicht"
+  },
+  "website": {
+    "name": "OXYGEN Lüftungsbau",
+    "url": "https://www.oxygen-lueftungsbau.de",
+    "sprache": "de-DE",
+    "region": "Deutschland, Sitz in Edenkoben"
+  },
+  "unternehmen": {
+    "branche": "Lüftungsbau, Anlagenbau, TGA",
+    "leistungen": [
+      "Bau- und Projektleitung (Priorität 1)",
+      "Projektassistenz (Priorität 1)",
+      "Lüftungstechnik",
+      "Anlagenbau",
+      "Rohrleitungsbau",
+      "CAD & Technische Systemplanung",
+      "Rauch- und Brandschutz",
+      "Montageteams"
+    ],
+    "zielgruppe": "Industrie, Gewerbe, Generalunternehmer, TGA-Firmen und Planungsbüros in ganz Deutschland",
+    "ziel": "anfragen",
+    "cta": {
+      "text": "Kurzanfrage",
+      "url": "/kontakt"
+    }
+  },
+  "autor": {
+    "name": "OXYGEN Lüftungsbau GmbH & Co. KG",
+    "rolle": "Unternehmen, keine Person nennen",
+    "url": "/unternehmen"
+  },
+  "tonfall": "Sie, sachlich, praxisnah, direkt",
+  "wettbewerber": [
+    "dasoluft.com",
+    "msm-lueftungsmontage.de",
+    "hnlgmbh.de"
+  ],
+  "plattform": {
+    "typ": "statisch mit Vercel-Funktion",
+    "inhalt_ordner": "api/_blog/artikel",
+    "url_muster": "/blog/{slug}"
+  },
+  "veroeffentlichung": {
+    "modus": "live",
+    "push": true
+  },
+  "sensibel": false,
+  "rhythmus": {
+    "erscheint": [
+      "mittwoch"
+    ],
+    "uhrzeit": "08:00",
+    "zeitzone": "Europe/Berlin",
+    "schreiben_tage_vorher": 2,
+    "vorrat": 3
+  },
+  "social": {
+    "aktiv": false,
+    "plattformen": []
+  },
+  "titelbild": {
+    "aktiv": true,
+    "ordner": "assets/blog",
+    "stil": "Realistische Baustellen- und Technikfotografie: Lüftungskanäle, Rohbau, Pläne. Kühles Tageslicht mit einem warmen Akzent, ruhig und präzise, Menschen nur von hinten."
+  }
+}

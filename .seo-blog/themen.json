@@ -1,0 +1,235 @@
+[
+  {
+    "titel": "Objektüberwachung TGA: Aufgaben in der Leistungsphase 8",
+    "keyword": "objektüberwachung tga aufgaben",
+    "neben_keywords": [
+      "hoai objektüberwachung tga",
+      "hoai lph 8 grundleistungen tga",
+      "bauüberwachung tga",
+      "bauleitung"
+    ],
+    "absicht": "informativ, nah an der Anfrage",
+    "suchvolumen": null,
+    "beleg": "Google-Suchvorschlag, abgerufen am 17.12.2026: \"objektüberwachung tga aufgaben\", \"hoai lph 8 grundleistungen tga\". Auf Seite 1 stehen auch kleine TGA-Büros.",
+    "begruendung": "Treffer erklären die Aufgaben aus Sicht der Planer. Es fehlt, was die ausführende Firma bereithalten muss.",
+    "eigener_beitrag": "Gegenüberstellung je Aufgabe: was geprüft wird und was der Betrieb vorbereitet",
+    "slug": "objektueberwachung-tga-aufgaben",
+    "freigabe_noetig": false,
+    "status": "veroeffentlicht",
+    "erscheint_am": "2026-12-23T08:00:00+01:00",
+    "url": "https://www.oxygen-lueftungsbau.de/blog/objektueberwachung-tga-aufgaben"
+  },
+  {
+    "titel": "Behinderungsanzeige auf der Baustelle: Inhalt, Frist, Ablauf",
+    "keyword": "behinderungsanzeige baustelle",
+    "neben_keywords": [
+      "behinderungsanzeige vob",
+      "behinderungsanzeige zurückweisen",
+      "behinderungsanzeige muster",
+      "behinderungsanzeige bgb"
+    ],
+    "absicht": "informativ",
+    "suchvolumen": null,
+    "beleg": "Google-Suchvorschlag, abgerufen am 17.12.2026: \"behinderungsanzeige baustelle\", \"behinderungsanzeige zurückweisen\", \"behinderungsanzeige bgb\"",
+    "begruendung": "Viele Treffer sind Juristenseiten ohne Beispiele aus Lüftung und TGA.",
+    "eigener_beitrag": "Beispiele aus dem Lüftungsbau (fehlende Durchbrüche, belegte Trassen) als gedachte Fälle, Checkliste der Projektassistenz. Quelle: VOB/B § 6. Keine Rechtsberatung",
+    "slug": "behinderungsanzeige-baustelle",
+    "freigabe_noetig": false,
+    "status": "geplant",
+    "erscheint_am": null,
+    "url": null
+  },
+  {
+    "titel": "Revisionsunterlagen TGA: Checkliste für die Übergabe",
+    "keyword": "checkliste revisionsunterlagen tga",
+    "neben_keywords": [
+      "revisionsunterlagen tga",
+      "revisionsunterlagen lüftung",
+      "dokumentation lüftungsanlage"
+    ],
+    "absicht": "informativ, nah an der Anfrage",
+    "suchvolumen": null,
+    "beleg": "Google-Suchvorschlag, abgerufen am 17.12.2026: \"checkliste revisionsunterlagen tga\", \"revisionsunterlagen lüftung\"",
+    "begruendung": "Genauer Begriff mit klarem Bedarf kurz vor der Abnahme.",
+    "eigener_beitrag": "Checkliste nach Gewerk und Zeitpunkt, Aufgabenteilung zwischen Bauleitung und Projektassistenz",
+    "slug": "checkliste-revisionsunterlagen-tga",
+    "freigabe_noetig": false,
+    "status": "geplant",
+    "erscheint_am": null,
+    "url": null
+  },
+  {
+    "titel": "Bedenkenanmeldung nach VOB: So gehen Sie vor",
+    "keyword": "bedenkenanmeldung vob",
+    "neben_keywords": [
+      "bedenkenanmeldung muster",
+      "bedenkenanzeige bau",
+      "bedenken gemäß § 4 abs. 3 vob/b"
+    ],
+    "absicht": "informativ",
+    "suchvolumen": null,
+    "beleg": "Google-Suchvorschlag, abgerufen am 17.12.2026: \"bedenkenanmeldung vob\", \"bedenkenanmeldung gemäß § 4 abs. 3 vob/b\"",
+    "begruendung": "Beispiele aus der Haustechnik fehlen bei den Treffern.",
+    "eigener_beitrag": "Typische Anlässe im Lüftungsbau als gedachte Fälle, Aufbau des Schreibens. Quelle: VOB/B § 4 Abs. 3 und § 13 Abs. 3. Keine Rechtsberatung",
+    "slug": "bedenkenanmeldung-vob",
+    "freigabe_noetig": false,
+    "status": "geplant",
+    "erscheint_am": null,
+    "url": null
+  },
+  {
+    "titel": "Externer Bauleiter: Wann er sich lohnt und was er übernimmt",
+    "keyword": "externer bauleiter",
+    "neben_keywords": [
+      "externe bauleitung",
+      "externer bauleiter kosten",
+      "externe bauleitung kosten",
+      "hkls bauleiter"
+    ],
+    "absicht": "kommerziell",
+    "suchvolumen": null,
+    "beleg": "Google-Suchvorschlag, abgerufen am 17.12.2026: \"externer bauleiter\", \"externer bauleiter kosten\", \"externe bauleitung kosten\"",
+    "begruendung": "Direkt an der wichtigsten Leistung. Bei Kosten nur erklären, wovon sie abhängen, keine eigenen Preise.",
+    "eigener_beitrag": "Aufgaben, Übergabe, Vorbereitung durch den Auftraggeber. Nichts zu Arbeitnehmerüberlassung oder Zeitarbeit, siehe ablauf.md",
+    "slug": "externer-bauleiter",
+    "freigabe_noetig": false,
+    "status": "geplant",
+    "erscheint_am": null,
+    "url": null
+  },
+  {
+    "titel": "Abnahme der Lüftungsanlage: Checkliste für Bauleiter",
+    "keyword": "abnahme lüftungsanlage checkliste",
+    "neben_keywords": [
+      "abnahme lüftungsanlage",
+      "abnahme von lüftungsanlagen nach din en 12599",
+      "inbetriebnahmeprotokoll lüftungsanlage",
+      "checkliste inbetriebnahme lüftungsanlage"
+    ],
+    "absicht": "informativ, nah an der Anfrage",
+    "suchvolumen": null,
+    "beleg": "Google-Suchvorschlag, abgerufen am 17.12.2026: \"abnahme lüftungsanlage checkliste\", \"checkliste inbetriebnahme lüftungsanlage\"",
+    "begruendung": "Hoher Praxisnutzen, Normtexte nur so weit zitieren, wie eine öffentlich lesbare Quelle sie belegt.",
+    "eigener_beitrag": "Reihenfolge von Vorbegehung bis Protokoll aus Sicht des ausführenden Betriebs",
+    "slug": "abnahme-lueftungsanlage-checkliste",
+    "freigabe_noetig": false,
+    "status": "geplant",
+    "erscheint_am": null,
+    "url": null
+  },
+  {
+    "titel": "Mehrkostenanzeige nach VOB: Aufbau und Zeitpunkt",
+    "keyword": "mehrkostenanzeige vob",
+    "neben_keywords": [
+      "mehrkostenanzeige nachtrag",
+      "mehrkostenanmeldung nach vob",
+      "mehrkostenanzeige ablehnen",
+      "nachtrag vob"
+    ],
+    "absicht": "informativ",
+    "suchvolumen": null,
+    "beleg": "Google-Suchvorschlag, abgerufen am 17.12.2026: \"mehrkostenanzeige vob/b\", \"mehrkostenanzeige nachtrag\", \"mehrkostenanzeige ablehnen\"",
+    "begruendung": "Passt zur Leistung \"Einschätzung und Dokumentation von Mehraufwand\".",
+    "eigener_beitrag": "Mehraufwand sauber dokumentieren: was am selben Tag festgehalten werden sollte. Quelle: VOB/B § 2. Keine Rechtsberatung",
+    "slug": "mehrkostenanzeige-vob",
+    "freigabe_noetig": false,
+    "status": "geplant",
+    "erscheint_am": null,
+    "url": null
+  },
+  {
+    "titel": "Bautagebuch: Wann es Pflicht ist und was hineingehört",
+    "keyword": "bautagebuch pflicht",
+    "neben_keywords": [
+      "bautagebuch pflicht auftragnehmer",
+      "vob bautagebuch pflicht",
+      "bautagebuch pflicht hoai",
+      "bautagebuch tga"
+    ],
+    "absicht": "informativ",
+    "suchvolumen": null,
+    "beleg": "Google-Suchvorschlag, abgerufen am 17.12.2026: \"bautagebuch pflicht auftragnehmer\", \"vob bautagebuch pflicht\", \"bautagebuch tga\"",
+    "begruendung": "Viele Treffer verkaufen Software und beantworten die Pflichtfrage ungenau.",
+    "eigener_beitrag": "Beispiel für einen vollständigen Tageseintrag im Lüftungsbau",
+    "slug": "bautagebuch-pflicht",
+    "freigabe_noetig": false,
+    "status": "geplant",
+    "erscheint_am": null,
+    "url": null
+  },
+  {
+    "titel": "Werk- und Montageplanung TGA: Wer liefert was?",
+    "keyword": "werk und montageplanung tga",
+    "neben_keywords": [
+      "werk und montageplanung vob",
+      "montageplanung lüftung",
+      "ausführungsplanung tga"
+    ],
+    "absicht": "informativ, nah an der Anfrage",
+    "suchvolumen": null,
+    "beleg": "Google-Suchvorschlag, abgerufen am 17.12.2026: \"werk und montageplanung tga\", \"werk und montageplanung vob\"",
+    "begruendung": "Führt zur Leistung CAD & Technische Systemplanung, die auch ohne Montage buchbar ist.",
+    "eigener_beitrag": "Abgrenzung zur Ausführungsplanung, Ablauf bis zur Freigabe",
+    "slug": "werk-und-montageplanung-tga",
+    "freigabe_noetig": false,
+    "status": "geplant",
+    "erscheint_am": null,
+    "url": null
+  },
+  {
+    "titel": "VDI 6022: Reinigung von Lüftungsanlagen richtig planen",
+    "keyword": "vdi 6022 reinigung lüftungsanlagen",
+    "neben_keywords": [
+      "rlt anlagen reinigung",
+      "vdi 6022 reinigungskonzept",
+      "lüftungsreinigung kosten"
+    ],
+    "absicht": "kommerziell",
+    "suchvolumen": null,
+    "beleg": "Google-Suchvorschlag, abgerufen am 17.12.2026: \"vdi 6022 reinigung lüftungsanlagen\", \"vdi 6022 reinigungskonzept\"",
+    "begruendung": "Leistung steht auf der Website. Nichts über Schulungen, Zertifikate oder Wartungsverträge behaupten.",
+    "eigener_beitrag": "Vorbereitung der Reinigung im laufenden Betrieb, Zugänglichkeit",
+    "slug": "vdi-6022-reinigung-lueftungsanlagen",
+    "freigabe_noetig": false,
+    "status": "geplant",
+    "erscheint_am": null,
+    "url": null
+  },
+  {
+    "titel": "Lüftungskanal-Aufmaß nach VOB: So wird es prüfbar",
+    "keyword": "aufmaß lüftung nach vob",
+    "neben_keywords": [
+      "lüftungskanal aufmaß",
+      "massenauszug lüftung"
+    ],
+    "absicht": "informativ",
+    "suchvolumen": null,
+    "beleg": "Google-Suchvorschlag, abgerufen am 17.12.2026: \"aufmaß lüftung nach vob\", \"lüftungskanal aufmaß\", \"massenauszug lüftung\"",
+    "begruendung": "Regeln stehen in der VOB/C (DIN 18379). Nur schreiben, wenn eine öffentlich lesbare, verlässliche Quelle die Regeln belegt.",
+    "eigener_beitrag": "Massenauszug aus dem CAD-Modell und Aufmaß vor Ort abgleichen",
+    "slug": "aufmass-lueftung-nach-vob",
+    "freigabe_noetig": false,
+    "status": "geplant",
+    "erscheint_am": null,
+    "url": null
+  },
+  {
+    "titel": "Brandschutzklappe: Einbau vorbereiten und dokumentieren",
+    "keyword": "brandschutzklappe einbau",
+    "neben_keywords": [
+      "brandschutzklappe einbau trockenbau",
+      "brandschutzklappe einbau decke",
+      "brandschutzklappe abstand"
+    ],
+    "absicht": "informativ",
+    "suchvolumen": null,
+    "beleg": "Google-Suchvorschlag, abgerufen am 17.12.2026: \"brandschutzklappe einbau\", \"brandschutzklappe einbau trockenbau\"",
+    "begruendung": "Jede Anforderung nur mit Norm, Zulassung oder Herstellerunterlage. Sonst Thema überspringen.",
+    "eigener_beitrag": "Abstimmung der Gewerke vor dem Schließen der Decke, Dokumentation",
+    "slug": "brandschutzklappe-einbau",
+    "freigabe_noetig": false,
+    "status": "geplant",
+    "erscheint_am": null,
+    "url": null
+  }
+]

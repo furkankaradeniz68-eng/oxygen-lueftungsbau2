@@ -1,0 +1,20 @@
+{
+  "briefing": { "url": "", "stand": null },
+  "website": { "name": "Musterbetrieb", "url": "https://www.example.de", "sprache": "de-DE", "region": "Düsseldorf" },
+  "unternehmen": {
+    "branche": "",
+    "leistungen": [],
+    "zielgruppe": "",
+    "ziel": "anfragen",
+    "cta": { "text": "Angebot anfragen", "url": "/kontakt" }
+  },
+  "autor": { "name": "", "rolle": "", "url": "" },
+  "tonfall": "Sie, sachlich, konkret",
+  "wettbewerber": [],
+  "plattform": { "typ": "nextjs", "inhalt_ordner": "", "url_muster": "/blog/{slug}" },
+  "veroeffentlichung": { "modus": "live", "push": true },
+  "sensibel": false,
+  "rhythmus": { "erscheint": ["mittwoch"], "uhrzeit": "08:00", "zeitzone": "Europe/Berlin", "schreiben_tage_vorher": 2, "vorrat": 3 },
+  "titelbild": { "aktiv": true, "ordner": "public/img/blog", "stil": "" },
+  "social": { "aktiv": false, "plattformen": [] }
+}
