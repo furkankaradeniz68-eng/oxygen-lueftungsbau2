@@ -1,6 +1,6 @@
 ---
 title: "Behinderungsanzeige auf der Baustelle: Inhalt, Frist, Ablauf"
-description: "Was in eine Behinderungsanzeige nach VOB/B gehört, wann sie fällig ist und wie Sie sie im Lüftungsbau belegen. Mit Aufbau, Beispielen und Checkliste."
+description: "Was in eine Behinderungsanzeige nach VOB/B gehört, wann sie fällig ist und wie Sie sie im Lüftungsbau belegen. Mit Aufbau, Beispielen und Belegliste."
 slug: behinderungsanzeige-baustelle
 erscheint_am: 2026-12-30T08:00:00+01:00
 bild: /assets/blog/behinderungsanzeige-baustelle.jpg
@@ -10,7 +10,7 @@ bild_nachweis: "Symbolbild, mit KI erstellt"
 
 Eine Behinderungsanzeige ist die schriftliche Meldung des Auftragnehmers an den Auftraggeber, dass er seine Leistung nicht wie geplant ausführen kann. Ist die VOB/B vereinbart, muss sie nach [§ 6 Absatz 1 VOB/B](https://dejure.org/gesetze/VOB-B/6) „unverzüglich schriftlich“ erfolgen. Wer wartet, riskiert, dass die Behinderung später nicht mehr berücksichtigt wird.
 
-Auf der Baustelle trifft das den Lüftungsbau besonders oft, weil er von vielen anderen abhängt: Durchbrüche, freie Trassen, Stromanschlüsse und Zugänge müssen stehen, bevor die erste Schelle gesetzt wird. Dieser Artikel zeigt, was in die Anzeige gehört, wie Sie sie aufbauen und wie Sie Ihre Angaben belegen.
+Auf der Baustelle ist der Lüftungsbau auf Vorleistungen anderer angewiesen: Durchbrüche müssen fertig, Trassen frei und Abschnitte zugänglich sein, bevor die Montage beginnen kann. Dieser Artikel zeigt, was in die Anzeige gehört, wie Sie sie aufbauen und wie Sie Ihre Angaben belegen.
 
 ## Was sagt die VOB/B zur Behinderungsanzeige?
 
@@ -18,7 +18,7 @@ Sinngemäß regelt § 6 Absatz 1 VOB/B drei Dinge: Glaubt sich der Auftragnehmer
 
 Das Wort „glaubt“ ist wichtig. Sie müssen die Behinderung nicht erst bewiesen haben, um sie anzuzeigen. Außerdem gilt die Regel nur, wenn die VOB/B im Vertrag vereinbart ist. Prüfen Sie das vor dem ersten Schreiben.
 
-Was die Anzeige bewirken kann, steht in Absatz 2: Ausführungsfristen werden verlängert, soweit die Behinderung durch einen Umstand aus dem Risikobereich des Auftraggebers, durch Streik oder Aussperrung im eigenen Betrieb oder bei einem unmittelbar zuarbeitenden Betrieb oder durch höhere Gewalt oder andere unabwendbare Umstände verursacht ist. Ob ein Fall darunter fällt, entscheidet sich am Vertrag und am Einzelfall.
+Was die Anzeige bewirken kann, steht in Absatz 2: Ausführungsfristen werden verlängert, soweit die Behinderung durch einen Umstand aus dem Risikobereich des Auftraggebers, durch Streik oder eine vom Arbeitgeberverband angeordnete Aussperrung im eigenen oder in einem unmittelbar zuarbeitenden Betrieb oder durch höhere Gewalt und andere unabwendbare Umstände verursacht ist. Wetter, mit dem bei Abgabe des Angebots normalerweise zu rechnen war, zählt ausdrücklich nicht als Behinderung. Ob ein Fall darunter fällt, entscheidet sich am Vertrag und am Einzelfall.
 
 ## Wann ist die Behinderungsanzeige fällig?
 
@@ -48,7 +48,7 @@ Ein belastbares Schreiben beantwortet sechs Fragen. Die Gliederung ist unsere Em
 5. **Was ist die Folge?** Welche Termine im Bauzeitenplan wackeln und welche Leistungen stehen still.
 6. **Was brauchen Sie?** Zum Beispiel: Durchbrüche herstellen, Trasse räumen, Plan freigeben, bis zu einem genannten Datum.
 
-Schreiben Sie dazu, dass Sie Ihre Leistung wieder aufnehmen, sobald die Hindernisse entfallen. Nach § 6 Absatz 3 VOB/B ist der Auftragnehmer verpflichtet, alles zu tun, was ihm billigerweise zugemutet werden kann, um die Weiterführung zu ermöglichen, und die Arbeiten unverzüglich wieder aufzunehmen. Zeigen Sie deshalb auch, was Sie bereits unternommen haben, etwa Teams in einen anderen Abschnitt umzusetzen.
+Schreiben Sie dazu, dass Sie Ihre Leistung wieder aufnehmen, sobald die Hindernisse entfallen. Nach § 6 Absatz 3 VOB/B ist der Auftragnehmer verpflichtet, alles zu tun, was ihm billigerweise zugemutet werden kann, um die Weiterführung zu ermöglichen, die Arbeiten nach dem Wegfall der Hindernisse unverzüglich wieder aufzunehmen und den Auftraggeber davon zu benachrichtigen. Zeigen Sie deshalb auch, was Sie bereits unternommen haben, etwa Teams in einen anderen Abschnitt umzusetzen.
 
 ## Wie belegen Sie die Behinderung?
 
@@ -67,7 +67,7 @@ Bleiben Sie sachlich: Wiederholen Sie die Tatsachen, ergänzen Sie fehlende Bele
 
 ### Reicht eine E-Mail?
 
-§ 6 Absatz 1 VOB/B verlangt die schriftliche Anzeige. Ob eine E-Mail dazu genügt, hängt von den vertraglichen Vereinbarungen ab. Fragen Sie das vor Baubeginn im Vertrag nach. Oft spart ein zusätzlicher Brief oder ein Schreiben mit Unterschrift später Streit.
+§ 6 Absatz 1 VOB/B verlangt die schriftliche Anzeige. Ob eine E-Mail dazu genügt, hängt von den vertraglichen Vereinbarungen ab. Klären Sie das am besten vor Baubeginn. Ein unterschriebenes Schreiben mit Zugangsnachweis ist der vorsichtigere Weg.
 
 ### Muss ich jede kleine Störung anzeigen?
 

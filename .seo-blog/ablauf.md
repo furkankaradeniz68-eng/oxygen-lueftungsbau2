@@ -19,7 +19,7 @@ pip install pillow
 python3 .claude/skills/seo-blog/scripts/titelbild.py --check
 python3 .claude/skills/seo-blog/scripts/titelbild.py --out assets/blog/<slug>.jpg --prompt "..."
 ```
-Kopf: `bild: /assets/blog/<slug>.jpg`, `bild_alt` beschreibt das Sichtbare, `bild_nachweis: "Symbolbild, mit KI erstellt"`, kein `og`. Nie als echtes Projekt, Team oder Kunden ausgeben. Das Bild wird auf dem Desktop oben und unten leicht beschnitten (21:9), Wichtiges gehört in die Mitte.
+Kopf: `bild: /assets/blog/<slug>.jpg`, `bild_alt` beschreibt das Sichtbare, `bild_nachweis: "Symbolbild, mit KI erstellt"`, kein `og`. Nie als echtes Projekt, Team oder Kunden ausgeben. Das Bild wird auf dem Desktop oben und unten leicht beschnitten (21:9), Wichtiges gehört in die Mitte. Warnwesten, Jacken, Helme und Pläne genau ansehen: Dort entsteht leicht Fantasieschrift. Im Prompt „plain unmarked safety vest“ schreiben oder die Weste weglassen.
 
 Klappt die Erzeugung nicht, eines dieser vorhandenen Bilder mit passendem `og` nehmen. Der Nachweis bleibt gleich, nicht zweimal nacheinander dasselbe Bild:
 
@@ -34,6 +34,8 @@ Klappt die Erzeugung nicht, eines dieser vorhandenen Bilder mit passendem `og` n
 ## Inhalt
 - Sie-Form, sachlich, praxisnah, direkt. 700 bis 1200 Wörter, gern Tabelle oder Checkliste.
 - Keine Rechtsberatung. Bei VOB, BGB und HOAI nur den Wortlaut aus der geöffneten Quelle erklären und am Ende den Hinweis wie im ersten Artikel setzen.
+- Gesetzes- und Vertragstexte im Original lesen, nicht nur über WebFetch, das fasst zusammen: `curl -sL <url>` und den ganzen Paragrafen mit allen Absätzen lesen, auf die sich der Artikel stützt. Aufzählungen in Regeln nicht verkürzen.
+- Aussagen wie „besonders oft“, „häufig“ oder „die meisten“ nur mit Quelle.
 - Brandschutz-Anforderungen nur mit Norm, Zulassung oder Herstellerunterlage als Quelle.
 - Gesperrt: Arbeitnehmerüberlassung, Personaldienstleistung, Zeitarbeit, Leiharbeit. Auch nicht am Rand erwähnen. Geht ein Thema nicht ohne, überspringen.
 - Interne Ziele: /leistungen, /lueftung-klimatechnik, /anlagenbau, /rohrleitungsbau, /cad-tga-planung, /einsatzmodelle, /kontakt und bereits erschienene Artikel. Mindestens zwei, davon einmal /kontakt.
