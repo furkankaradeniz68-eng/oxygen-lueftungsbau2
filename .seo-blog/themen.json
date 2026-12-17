@@ -30,14 +30,14 @@
     ],
     "absicht": "informativ",
     "suchvolumen": null,
-    "beleg": "Google-Suchvorschlag, abgerufen am 17.12.2026: \"behinderungsanzeige baustelle\", \"behinderungsanzeige zurückweisen\", \"behinderungsanzeige bgb\"",
+    "beleg": "Google-Suchvorschlag, abgerufen am 17.12.2026: \"behinderungsanzeige baustelle\", \"behinderungsanzeige zurückweisen\", \"behinderungsanzeige bgb\". Gelesen am 17.12.2026: bauprofessor.de und Deutsche Handwerks Zeitung, beide ohne Lüftungsbeispiele, Muster oder Checkliste",
     "begruendung": "Viele Treffer sind Juristenseiten ohne Beispiele aus Lüftung und TGA.",
     "eigener_beitrag": "Beispiele aus dem Lüftungsbau (fehlende Durchbrüche, belegte Trassen) als gedachte Fälle, Checkliste der Projektassistenz. Quelle: VOB/B § 6. Keine Rechtsberatung",
     "slug": "behinderungsanzeige-baustelle",
     "freigabe_noetig": false,
-    "status": "geplant",
-    "erscheint_am": null,
-    "url": null
+    "status": "veroeffentlicht",
+    "erscheint_am": "2026-12-30T08:00:00+01:00",
+    "url": "https://www.oxygen-lueftungsbau.de/blog/behinderungsanzeige-baustelle"
   },
   {
     "titel": "Revisionsunterlagen TGA: Checkliste für die Übergabe",
