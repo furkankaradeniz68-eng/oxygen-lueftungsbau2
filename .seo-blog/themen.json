@@ -49,14 +49,14 @@
     ],
     "absicht": "informativ, nah an der Anfrage",
     "suchvolumen": null,
-    "beleg": "Google-Suchvorschlag, abgerufen am 17.12.2026: \"checkliste revisionsunterlagen tga\", \"revisionsunterlagen lüftung\"",
+    "beleg": "Google-Suchvorschlag, abgerufen am 17.12.2026: \"checkliste revisionsunterlagen tga\", \"revisionsunterlagen lüftung\". Gelesen am 21.12.2026: Pflichtenheft Revisionsunterlagen Stadt Mülheim, BG ETEM S125, HOAI Anlage 15, VOB/B § 12; Treffer sind Pflichtenhefte einzelner Auftraggeber und eine Mustercheckliste ohne Zeitplan oder Aufgabenteilung",
     "begruendung": "Genauer Begriff mit klarem Bedarf kurz vor der Abnahme.",
     "eigener_beitrag": "Checkliste nach Gewerk und Zeitpunkt, Aufgabenteilung zwischen Bauleitung und Projektassistenz",
     "slug": "checkliste-revisionsunterlagen-tga",
     "freigabe_noetig": false,
-    "status": "geplant",
-    "erscheint_am": null,
-    "url": null
+    "status": "veroeffentlicht",
+    "erscheint_am": "2027-01-06T08:00:00+01:00",
+    "url": "https://www.oxygen-lueftungsbau.de/blog/checkliste-revisionsunterlagen-tga"
   },
   {
     "titel": "Bedenkenanmeldung nach VOB: So gehen Sie vor",
