@@ -14,7 +14,7 @@
   "plattform": { "typ": "nextjs", "inhalt_ordner": "", "url_muster": "/blog/{slug}" },
   "veroeffentlichung": { "modus": "live", "push": true },
   "sensibel": false,
-  "rhythmus": { "erscheint": ["mittwoch"], "uhrzeit": "08:00", "zeitzone": "Europe/Berlin", "schreiben_tage_vorher": 2, "vorrat": 3 },
+  "rhythmus": { "erscheint": ["mittwoch"], "uhrzeit": "13:00", "zeitzone": "Europe/Berlin", "schreiben": "am_erscheinungstag" },
   "titelbild": { "aktiv": true, "ordner": "public/img/blog", "stil": "" },
   "social": { "aktiv": false, "plattformen": [] }
 }

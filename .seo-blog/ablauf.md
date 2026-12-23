@@ -8,7 +8,7 @@
 
 ## Kopf des Artikels
 Pflichtfelder: `title` (höchstens 60 Zeichen), `description` (120 bis 155 Zeichen), `slug`, `erscheint_am`, `bild`, `bild_alt`, `bild_nachweis`. `og` nur bei einem Ersatzbild.
-- `erscheint_am` immer mit Zeitzone: `2026-12-23T08:00:00+01:00`, in der Sommerzeit (Ende März bis Ende Oktober) `+02:00`.
+- `erscheint_am` immer mit Zeitzone: `2027-01-13T13:00:00+01:00`, in der Sommerzeit (Ende März bis Ende Oktober) `+02:00`.
 - `aktualisiert_am` nur beim Auffrischen, gleiches Format.
 - Keine H1 im Text, der Titel wird als H1 ausgegeben. Autor ist immer die Firma, kein Feld nötig.
 
@@ -60,4 +60,5 @@ git config user.email "$(git log -1 --author='Furkan Karadeniz' --format=%ae)"
 - Commit-Nachricht auf Englisch, zum Beispiel `Add blog article: site obstruction notice`.
 
 ## Termine
-Mittwochs 8:00 Uhr. Der nächste freie Termin ist der erste Mittwoch nach dem spätesten `erscheint_am`, frühestens der kommende Mittwoch.
+Jeden Mittwoch um 13:00 Uhr (Europe/Berlin) wird ein Artikel geschrieben und im selben Lauf veröffentlicht. `erscheint_am` ist das heutige Datum mit
+13:00 Uhr. Gibt es schon einen Artikel mit dem heutigen Datum, keinen neuen schreiben und den Lauf beenden. Keine Artikel auf Vorrat.

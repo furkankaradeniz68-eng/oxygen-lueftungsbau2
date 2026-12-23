@@ -50,11 +50,11 @@ Search Console ist kostenlos und die wichtigste Messquelle. Ist sie nicht einger
 
 ## 5. Themenplan und erster Artikel
 
-Modus **themen** ausführen, dann den ersten Artikel schreiben und mit Termin einstellen. Kommen vom Nutzer Korrekturen am Tonfall, in
+Modus **themen** ausführen, dann den ersten Artikel schreiben und veröffentlichen. Kommen vom Nutzer Korrekturen am Tonfall, in
 `config.json` unter `tonfall` festhalten. Nicht auf eine Abnahme warten.
 
 ## 6. Routine
 
-Pflichtschritt direkt nach dem ersten Artikel, siehe [rhythmus.md](rhythmus.md). Immer in der Cloud. Ohne anderen Wunsch: mittwochs 8:00 Uhr,
-Modus `live`. Dafür muss das Projekt auf GitHub liegen. Fehlt es dort, ein privates Repository anlegen. Ergebnis in `veroeffentlichung` und `rhythmus` festhalten, Probelauf auswerten, dem Nutzer den Link zur Routine geben.
+Pflichtschritt direkt nach dem ersten Artikel, siehe [rhythmus.md](rhythmus.md). Immer in der Cloud. Ohne anderen Wunsch: mittwochs 13:00 Uhr,
+Schreiben und Veröffentlichen im selben Lauf, Modus `live`. Dafür muss das Projekt auf GitHub liegen. Fehlt es dort, ein privates Repository anlegen. Ergebnis in `veroeffentlichung` und `rhythmus` festhalten, Probelauf auswerten, dem Nutzer den Link zur Routine geben.
 Besonderheiten der Website (Kopfdaten, Bilder, Build, Git-Autor) in `.seo-blog/ablauf.md` schreiben, damit jeder Lauf sie kennt.

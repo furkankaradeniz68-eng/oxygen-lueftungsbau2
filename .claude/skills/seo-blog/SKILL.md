@@ -33,12 +33,12 @@ Immer in dieser Reihenfolge. Kein Schritt wird übersprungen, auch wenn der Nutz
 1. **Briefing**: Google Doc vorausgefüllt anlegen, der Nutzer ergänzt und gibt frei ([briefing.md](references/briefing.md))
 2. **Einrichten**: Freigabe in `.seo-blog/` übernehmen, Blog-Bereich bauen ([einrichten.md](references/einrichten.md))
 3. **Keywords und Themenplan**: 8 bis 12 Themen mit belegtem Haupt-Keyword ([keywords.md](references/keywords.md))
-4. **Erster Artikel**: schreiben, prüfen, mit Termin einstellen. Link und Termin nennen, nicht auf eine Abnahme warten
+4. **Erster Artikel**: schreiben, prüfen, veröffentlichen. Link nennen, nicht auf eine Abnahme warten
 5. **Routine**: Cloud-Routine anlegen, Probelauf prüfen ([rhythmus.md](references/rhythmus.md))
 6. **Messen**: Search Console auswerten und den Themenplan danach ausrichten
 
 Nach der Freigabe des Briefings die Schritte 2 bis 5 in einem Zug erledigen, ohne dazwischen zu fragen. Sinnvolle Vorgaben selbst wählen
-(Mittwoch 8:00 Uhr, Modus `live`) und am Ende nennen. Nur anhalten, wenn etwas fehlt, das allein der Nutzer hat: ein Zugang, eine
+(Mittwoch 13:00 Uhr, Schreiben und Veröffentlichen am selben Tag, Modus `live`) und am Ende nennen. Nur anhalten, wenn etwas fehlt, das allein der Nutzer hat: ein Zugang, eine
 Berechtigung, ein Widerspruch im Briefing. Verlangt die App selbst eine Erlaubnis, zum Beispiel für Upload oder Routine, sie einmal gesammelt
 einholen und nicht umgehen. Erst mit der laufenden Cloud-Routine ist die Einrichtung fertig.
 
@@ -92,10 +92,9 @@ zu schreiben, die ihr Konkurrenz macht.
 ## Modus: schreiben
 
 1. **Stand prüfen.** Gibt es `.seo-blog/ablauf.md`, zuerst lesen: Dort stehen die Besonderheiten dieser Website. Briefing auf
-   Änderungen prüfen (Abschnitt 4 in `briefing.md`). Im Modus `live` nichts schreiben, wenn schon `rhythmus.vorrat` Artikel mit
-   künftigem Termin bereitstehen. Im Modus `entwurf`: Warten schon so viele Artikel mit Status
-   `entwurf` auf Freigabe wie in `rhythmus.vorrat` steht, keinen neuen schreiben, sondern daran erinnern. Ein Stapel ungelesener
-   Entwürfe hilft niemandem.
+   Änderungen prüfen (Abschnitt 4 in `briefing.md`). Im Modus `live` nichts schreiben, wenn es für das heutige
+   Datum schon einen Artikel gibt. Im Modus `entwurf`: Warten schon 3 Artikel mit Status `entwurf` auf Freigabe, keinen neuen
+   schreiben, sondern daran erinnern. Ein Stapel ungelesener Entwürfe hilft niemandem.
 2. **Thema und Keyword wählen.** Das oberste mit Status `geplant`, außer der Nutzer nennt eines. Haupt-Keyword nach
    [keywords.md](references/keywords.md) prüfen: gesucht, passend, erreichbar, frei. Fällt es durch, das Keyword schärfen oder das nächste Thema nehmen.
 3. **Recherchieren.** Die 3 bis 5 besten Treffer lesen. Festhalten: Was will der Suchende wirklich? Welches Format rankt?
@@ -114,7 +113,7 @@ zu schreiben, die ihr Konkurrenz macht.
    ```
    Liegt der Skill im Projekt, entsprechend `.claude/skills/seo-blog/scripts/…`. Fehler beheben, Warnungen abwägen.
    Das Skript sieht Formales, nicht die Qualität. Den Artikel danach einmal als Kunde lesen.
-7. **Termin setzen.** `erscheint_am` ist der nächste freie Termin aus `rhythmus`. Das Datum gehört in den Artikel selbst, siehe
+7. **Termin setzen.** `erscheint_am` ist heute mit der Uhrzeit aus `rhythmus`, der Artikel ist also gleich nach dem Hochladen sichtbar. Das Datum gehört in den Artikel selbst, siehe
    [references/rhythmus.md](references/rhythmus.md).
 8. **Übergeben** nach [references/plattformen.md](references/plattformen.md), passend zu `veroeffentlichung.modus`:
    - `entwurf`: nur wenn der Nutzer für diese Website eine Freigabe je Artikel wünscht. Eigener Branch mit Pull Request oder Entwurf im CMS.
